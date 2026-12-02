@@ -1,0 +1,6 @@
+{
+  "name": "IRONLOG 健身重訓菜單與組數記錄卡",
+  "description": "純前端深色模式健身重訓菜單與組數動態記錄卡，支援瀏覽器 LocalStorage 自動儲存、今日總訓練容量統計與 60 秒組間休息倒數計時器。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
